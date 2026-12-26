@@ -1,0 +1,29 @@
+# Datasets, models and local runs
+data/
+checkpoints/
+*.pth
+*.pt
+*.ckpt
+*.pkl
+**/results/generated/
+runs/
+wandb/
+
+# Environments and local settings
+.venv/
+venv/
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Local course materials
+*.docx
+*.pptx
+*.xlsx
+*.pdf
